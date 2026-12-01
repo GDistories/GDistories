@@ -1,4 +1,4 @@
-- 👋 Hi, I’m Jiaxiang Gao @GDistories
+- 👋 Hi, I’m Jason Ko @GDistories
 - Graduated with a master’s degree from the Hong Kong University of Science and Technology (Guangzhou)
 - Currently working at Huawei, focusing on machine learning for image risk control
 
